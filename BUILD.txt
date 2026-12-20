@@ -1,0 +1,2 @@
+Build (Mono):  mcs -target:winexe -optimize+ -out:BGE_SaveEditor.exe -win32icon:app.ico -r:System.Windows.Forms.dll -r:System.Drawing.dll -r:System.Core.dll Cbor.cs MainForm.cs Stabilizer.cs
+Or add the .cs files to a .NET Framework 4.x WinForms project in Visual Studio.
